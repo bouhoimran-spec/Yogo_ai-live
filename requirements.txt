@@ -1,0 +1,5 @@
+flask
+aiohttp
+google-genai
+gunicorn
+duckduckgo-search
