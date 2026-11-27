@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yogo AI</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<script src="https://jsdelivr.net"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="intro" style="position:fixed;inset:0;background:#000;z-index:99;display:flex;align-items:center;justify-content:center">
+  <video src="/intro.mp4" autoplay muted playsinline style="width:100%;max-width:600px" onended="this.parentElement.remove()"></video>
+  <button onclick="this.parentElement.remove()" style="position:absolute;top:20px;right:20px;background:#1e1e1c;color:#fff;border:1px solid #444;padding:6px 12px;border-radius:8px;cursor:pointer">Skip ✕</button>
+</div>
+<header><span>✦ Yogo AI</span><span style="font-size:0.8rem;color:#9c9a92">Strict Intelligence</span></header>
+<div class="main">
+  <div class="greeting" id="greet">What would you like to verify or build?</div>
+  <div id="quota" style="text-align:center;font-size:0.8rem;color:#9c9a92;margin-bottom:10px"></div>
+  <div class="composer">
+    <textarea id="q" dir="auto" placeholder="Ask anything, test physics, or calculate..."></textarea>
+    <div class="toolbar">
+      <div class="modes">
+        <div class="plus-wrap">
+          <button class="plus-btn" onclick="toggleMenu()">+</button>
+          <div class="menu" id="plusMenu">
+            <button class="m-btn" onclick="setMode('chat',this);toggleMenu()">✦ Normal Chat</button>
+            <button class="m-btn" onclick="setMode('img',this);toggleMenu()">🎨 Create Image</button>
+            <button class="m-btn" onclick="setMode('sim',this);toggleMenu()">💻 Live Artifact</button>
+            <label class="m-btn">📎 Upload Image <input type="file" id="imgIn" accept="image/*" hidden onchange="toggleMenu()"></label>
+            <a href="https://labs.google" target="_blank" class="m-btn" style="text-decoration:none">🎬 Google Flow</a>
+          </div>
+        </div>
+        <button class="m-btn active" id="btnFast" onclick="setDepth('fast')">⚡ Quick (3s)</button>
+        <button class="m-btn" id="btnDeep" onclick="setDepth('deep')">🔍 Deep (20s+)</button>
+        <button class="m-btn" onclick="mic()">🎤</button>
+      </div>
+      <button class="send" onclick="go()">↑</button>
+    </div>
+  </div>
+  <div id="out" dir="auto"></div>
+</div>
+<script src="/script.js"></script>
+</body>
+</html>
