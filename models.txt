@@ -1,0 +1,4 @@
+DeepSeek R1 | deepseek/deepseek-r1:free | فكك المسألة خطوة بخطوة بعمق منطقي ورياضي صارم واكشف أي ثغرة علمية.
+NVIDIA Nemotron Ultra | nvidia/nemotron-3-ultra:free | قدم تحليلاً هندسياً وفيزيائياً فائق الدقة مدعوماً بالقوانين.
+Qwen 3 235B | qwen/qwen3-235b-a22b:free | استخرج أعمق الاستنتاجات العلمية والحلول التقنية المتقدمة.
+Llama 3.3 70B | meta-llama/llama-3.3-70b-instruct:free | نظم الحل في خطة عملية محكمة خالية من الأخطاء.
