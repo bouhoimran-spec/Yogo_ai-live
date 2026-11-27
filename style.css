@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { background: #141413; color: #e8e6e1; font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif; font-weight: 300; margin: 0; display: flex; flex-direction: column; min-height: 100vh; letter-spacing: 0.2px; }
+header { padding: 16px 24px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between; align-items: center; font-weight: 500; color: #e07a5f; font-size: 0.95rem; }
+.main { max-width: 720px; width: 100%; margin: auto; padding: 24px 16px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.greeting { font-size: 1.85rem; font-weight: 300; text-align: center; margin-bottom: 24px; color: #f4f2ed; letter-spacing: -0.4px; }
+.composer { background: #1e1e1c; border: 1px solid rgba(255,255,255,0.09); border-radius: 20px; padding: 14px 18px; box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+textarea { width: 100%; background: transparent; border: none; color: #f4f2ed; font-family: inherit; font-weight: 300; font-size: 1rem; resize: none; outline: none; min-height: 54px; line-height: 1.5; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.05); }
+.modes { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.m-btn { background: transparent; color: #9c9a92; border: 1px solid rgba(255,255,255,0.08); padding: 6px 12px; border-radius: 10px; font-family: inherit; font-size: 0.8rem; cursor: pointer; transition: 0.2s; }
+.m-btn:hover, .m-btn.active { background: rgba(224,122,95,0.12); color: #e07a5f; border-color: rgba(224,122,95,0.3); }
+.send { background: #e07a5f; color: #141413; border: none; width: 32px; height: 32px; border-radius: 10px; font-weight: 600; cursor: pointer; }
+.card { background: transparent; border-top: 1px solid rgba(255,255,255,0.07); padding: 20px 4px; margin-top: 18px; line-height: 1.75; font-size: 0.98rem; }
+.card pre { background: #1e1e1c; padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); overflow-x: auto; }
+.plus-wrap { position: relative; }
+.plus-btn { background: rgba(255,255,255,0.05); color: #e8e6e1; border: 1px solid rgba(255,255,255,0.1); width: 32px; height: 32px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; }
+.menu { display: none; position: absolute; bottom: 42px; left: 0; background: #1e1e1c; border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 8px; width: 185px; flex-direction: column; gap: 5px; z-index: 20; }
+.menu.show { display: flex; }
+iframe, img { width: 100%; border-radius: 14px; margin-top: 12px; border: 1px solid rgba(255,255,255,0.1); }
